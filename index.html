@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohammad Ali Sumon | Academic Resume & Portfolio</title>
+    <meta name="description" content="Personal Portfolio of Mohammad Ali Sumon - Student of Social Work at SUST, Aspiring Research Assistant, and Community Volunteer. Detail-oriented, target-driven, and active in field research.">
+    <meta name="author" content="Mohammad Ali Sumon">
+    
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Dynamic Decorative Elements -->
+    <div class="bg-decor" style="top: 15%; left: 5%; width: 250px; height: 250px; background: var(--color-accent);"></div>
+    <div class="bg-decor" style="top: 55%; right: 5%; width: 300px; height: 300px; background: var(--color-accent2);"></div>
+
+    <!-- ==========================================================================
+       HEADER & NAVIGATION
+       ========================================================================== -->
+    <header class="navbar">
+        <div class="container">
+            <a href="#" class="logo">
+                <span>MAS.</span>
+            </a>
+            <nav class="nav-links">
+                <a href="#about" class="nav-link active">About</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#credentials" class="nav-link">Credentials</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <!-- Print CV Button -->
+                <button id="print-cv" class="nav-btn" title="Print/Export CV as PDF" aria-label="Print CV">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-printer"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 14h12v8H6z"/><path d="M6 2h12v4H6z"/></svg>
+                </button>
+                <!-- Theme Toggle Button -->
+                <button id="theme-toggle" class="nav-btn" title="Toggle Theme" aria-label="Switch Theme">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></svg>
+                </button>
+                <!-- Mobile Menu Button -->
+                <button id="menu-toggle" class="menu-toggle" title="Menu" aria-label="Open Menu">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==========================================================================
+       HERO SECTION
+       ========================================================================== -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <span class="badge hero-tag">Shahjalal University of Science & Technology</span>
+                    <h1 class="hero-title">Mohammad Ali <span>Sumon</span></h1>
+                    <p class="hero-subtitle">Student of Social Work | Aspiring Research Assistant | Community Volunteer</p>
+                    <p class="hero-desc">
+                        Undergraduate Social Work student at SUST, Sylhet, with hands-on experience in field data collection, structured survey administration, and community engagement. Familiar with communities in Sylhet and Moulvibazar divisions through academic fieldwork and volunteer flood-relief operations. Detail-oriented, target-driven, and comfortable working in rural and peri-urban environments across Bangladesh.
+                    </p>
+                    
+                    <!-- Contacts panel -->
+                    <div class="hero-contact-info">
+                        <div class="hero-contact-item">
+                            <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            <a href="tel:+8801791612845">+8801791612845</a>
+                        </div>
+                        <div class="hero-contact-item">
+                            <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            <a href="tel:+8801576746059">+8801576746059</a>
+                        </div>
+                        <div class="hero-contact-item">
+                            <svg viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                            <a href="mailto:2021233007@student.sust.edu">2021233007@student.sust.edu</a>
+                        </div>
+                        <div class="hero-contact-item">
+                            <svg viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                            <a href="mailto:mohammad.scw.sust@gmail.com">mohammad.scw.sust@gmail.com</a>
+                        </div>
+                        <div class="hero-contact-item">
+                            <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                            <a href="https://linkedin.com/in/mohammadalisumon2845" target="_blank">linkedin.com/in/mohammadalisumon2845</a>
+                        </div>
+                    </div>
+
+                    <div class="hero-btns">
+                        <a href="#contact" class="btn btn-primary">
+                            <svg style="width:16px;height:16px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+                            Get In Touch
+                        </a>
+                        <button id="print-cv-hero" class="btn btn-secondary" onclick="window.print()">
+                            <svg style="width:16px;height:16px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+                            Print/Download CV
+                        </button>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="profile-avatar-wrapper">
+                        <div class="profile-avatar-inner">
+                            <img src="profile_avatar.png" alt="Mohammad Ali Sumon">
+                        </div>
+                        <div class="profile-badge">
+                            <span class="profile-badge-icon"></span>
+                            <span style="font-size:0.85rem; font-weight:600;">Available for Research Roles</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       ABOUT SECTION
+       ========================================================================== -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Profile Summary</h2>
+                <p class="section-subtitle">A brief overview of my professional identity and background</p>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-text">
+                    <h3>Social Work Professional & Researcher</h3>
+                    <p>
+                        I am an undergraduate Social Work student at Shahjalal University of Science and Technology (SUST), Sylhet. Through my academic path and fieldwork, I have built solid competencies in community communication, field data collection, and structured survey administration.
+                    </p>
+                    <p>
+                        My academic investigations have taken me to migration-affected rural and peri-urban communities across the Sylhet and Moulvibazar divisions. These experiences have shaped my research outlook, training me to remain resilient, objective, and deeply empathetic to the communities I work with.
+                    </p>
+                </div>
+
+                <div class="about-features">
+                    <div class="feature-item">
+                        <div class="feature-icon-box">
+                            <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8z"/><circle cx="12" cy="12" r="3"/></svg>
+                        </div>
+                        <div>
+                            <h4 class="feature-title">Detail-Oriented & Target-Driven</h4>
+                            <p class="feature-desc">Dedicated to high data fidelity, maintaining accuracy, ethical considerations, and rigorous research methodologies during field studies.</p>
+                        </div>
+                    </div>
+
+                    <div class="feature-item">
+                        <div class="feature-icon-box">
+                            <svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                        </div>
+                        <div>
+                            <h4 class="feature-title">Community & Rapport Building</h4>
+                            <p class="feature-desc">Skilled in establishing immediate rapport with community respondents, especially in sensitive rural and marginalized environments.</p>
+                        </div>
+                    </div>
+
+                    <div class="feature-item">
+                        <div class="feature-icon-box">
+                            <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                        </div>
+                        <div>
+                            <h4 class="feature-title">Active Volunteer Catalyst</h4>
+                            <p class="feature-desc">Active in multiple critical emergency disaster response deployments, flood relief events, and local student development associations.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       EDUCATION SECTION
+       ========================================================================== -->
+    <section class="section" id="education" style="background-color: var(--bg-secondary);">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Education</h2>
+                <p class="section-subtitle">Academic degrees and diplomas</p>
+            </div>
+
+            <div class="edu-timeline">
+                <!-- SUST BSS -->
+                <div class="edu-item">
+                    <div class="edu-dot"></div>
+                    <div class="glass-card edu-card">
+                        <div class="edu-header">
+                            <div>
+                                <h3 class="edu-title">Bachelor of Social Science (Social Work)</h3>
+                                <span class="edu-inst">Shahjalal University of Science and Technology (SUST), Sylhet</span>
+                            </div>
+                            <div class="edu-cgpa">CGPA: 3.65 / 4.00</div>
+                        </div>
+                        <div class="edu-meta">
+                            <span>
+                                <svg viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="M8 2v4"/><path d="M16 2v4"/></svg>
+                                Expected Graduation: 2027
+                            </span>
+                            <span>
+                                <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                                Up to 3rd Year, 2nd Semester
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Arabic Diploma -->
+                <div class="edu-item">
+                    <div class="edu-dot"></div>
+                    <div class="glass-card edu-card">
+                        <div class="edu-header">
+                            <div>
+                                <h3 class="edu-title">Diploma in Arabic Language</h3>
+                                <span class="edu-inst">SUST Institute of Modern Languages, Sylhet</span>
+                            </div>
+                            <div class="edu-cgpa">CGPA: 4.00 / 4.00</div>
+                        </div>
+                        <div class="edu-meta">
+                            <span>
+                                <svg viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="M8 2v4"/><path d="M16 2v4"/></svg>
+                                Passing Year: 2024
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Alim (Madrasah Board) -->
+                <div class="edu-item">
+                    <div class="edu-dot"></div>
+                    <div class="glass-card edu-card">
+                        <div class="edu-header">
+                            <div>
+                                <h3 class="edu-title">Alim (Higher Secondary)</h3>
+                                <span class="edu-inst">Badedewrail Fultoli Kamil Madrasah, Zakiganj, Sylhet</span>
+                            </div>
+                            <div class="edu-cgpa">GPA: 5.00 / 5.00</div>
+                        </div>
+                        <div class="edu-meta">
+                            <span>
+                                <svg viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="M8 2v4"/><path d="M16 2v4"/></svg>
+                                Passing Year: 2021
+                            </span>
+                            <span>MAD Board</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dakhil (Madrasah Board) -->
+                <div class="edu-item">
+                    <div class="edu-dot"></div>
+                    <div class="glass-card edu-card">
+                        <div class="edu-header">
+                            <div>
+                                <h3 class="edu-title">Dakhil (Secondary)</h3>
+                                <span class="edu-inst">Hingajia Senior Madrasah, Kulaura, Moulvibazar</span>
+                            </div>
+                            <div class="edu-cgpa">GPA: 4.88 / 5.00</div>
+                        </div>
+                        <div class="edu-meta">
+                            <span>
+                                <svg viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="M8 2v4"/><path d="M16 2v4"/></svg>
+                                Passing Year: 2019
+                            </span>
+                            <span>MAD Board</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       EXPERIENCE SECTION (RESEARCH & PROFESSIONAL)
+       ========================================================================== -->
+    <section class="section" id="experience">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Experience</h2>
+                <p class="section-subtitle">Academic research campaigns, professional career roles, and institutional projects</p>
+            </div>
+
+            <div class="experience-tabs-wrapper">
+                <!-- Filters navigation -->
+                <div class="filter-nav">
+                    <button class="filter-btn active" data-filter="all">All Experiences</button>
+                    <button class="filter-btn" data-filter="research">Research & Fieldwork</button>
+                    <button class="filter-btn" data-filter="professional">Professional Career</button>
+                </div>
+
+                <div class="experience-grid">
+                    <!-- Experience 1: Field Campaign (Research) -->
+                    <div class="glass-card exp-card show" data-category="research">
+                        <span class="badge exp-type-badge">Research & Field</span>
+                        <h3 class="exp-title">Departmental Field Campaign</h3>
+                        <div class="exp-org">SUST, Department of Social Work</div>
+                        <div class="exp-date">
+                            <svg viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="M8 2v4"/><path d="M16 2v4"/></svg>
+                            2nd Year, 2nd Semester Academic Campaign
+                        </div>
+                        <p class="exp-desc">
+                            Conducted structured data collection, analysis, and formal report writing as part of a department-organised field campaign. Administered questionnaires with community respondents and maintained data accuracy across the collection process.
+                        </p>
+                    </div>
+
+                    <!-- Experience 2: Seminar Research Paper (Research) -->
+                    <div class="glass-card exp-card show" data-category="research">
+                        <span class="badge exp-type-badge">Research Project</span>
+                        <h3 class="exp-title">Seminar Research Paper</h3>
+                        <div class="exp-org">SUST, Department of Social Work</div>
+                        <div class="exp-date">
+                            <svg viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="M8 2v4"/><path d="M16 2v4"/></svg>
+                            3rd Year, 2nd Semester Academic Paper
+                        </div>
+                        <p class="exp-desc">
+                            Carrying out independent academic research on the "Culture of Silence". Applying qualitative research methods including literature reviews, structured data collection, and scholarly academic writing.
+                        </p>
+                    </div>
+
+                    <!-- Experience 3: National Parliament Election Observer (Research) -->
+                    <div class="glass-card exp-card show" data-category="research">
+                        <span class="badge exp-type-badge">Observation</span>
+                        <h3 class="exp-title">Election Observer</h3>
+                        <div class="exp-org">Human Rights Support Society (HRSS) & Bangladesh Election Commission</div>
+                        <div class="exp-date">
+                            <svg viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="M8 2v4"/><path d="M16 2v4"/></svg>
+                            12 February 2026
+                        </div>
+                        <p class="exp-desc">
+                            Monitored the electoral process before, during, and after polling for Bangladesh's 13th National Parliament Election and Referendum 2026. Contributed to transparency, accountability, and public confidence. Operated under the Election Observation Guidelines 2025.
+                        </p>
+                    </div>
+
+                    <!-- Experience 4: DeltaVix (Professional) -->
+                    <div class="glass-card exp-card show" data-category="professional">
+                        <span class="badge exp-type-badge">Teaching Role</span>
+                        <h3 class="exp-title">Part-Time Teaching Employee</h3>
+                        <div class="exp-org">DeltaVix</div>
+                        <div class="exp-date">
+                            <svg viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="M8 2v4"/><path d="M16 2v4"/></svg>
+                            December 2025 – Present
+                        </div>
+                        <p class="exp-desc">
+                            Responsible for lecturing courses in Sociology, Social Work, Civics, Logic, History, and Islamic History. Developed customized structured lesson plans, created curricular handouts, and tracked student progress.
+                        </p>
+                    </div>
+
+                    <!-- Experience 5: Staff Asia Content Writing (Teaching / Professional) -->
+                    <div class="glass-card exp-card show" data-category="professional">
+                        <span class="badge exp-type-badge">Teaching Experience</span>
+                        <h3 class="exp-title">Content Writer</h3>
+                        <div class="exp-org">Staff Asia</div>
+                        <div class="exp-date">
+                            <svg viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="M8 2v4"/><path d="M16 2v4"/></svg>
+                            November 2024 – February 2025 (3 Months)
+                        </div>
+                        <p class="exp-desc">
+                            Produced structured educational content and course materials for the UK higher education market. Conducted market research, authored academic syllabi, and designed learning modules — leveraging strong research synthesis and academic writing skills to deliver curriculum-aligned content for student audiences.
+                        </p>
+                        <div style="display:flex; flex-wrap:wrap; gap:0.4rem; margin-top:0.75rem;">
+                            <span style="font-size:0.78rem; padding:0.25rem 0.65rem; border-radius:20px; background:var(--color-accent); color:#fff; font-weight:600;">Content Writing</span>
+                            <span style="font-size:0.78rem; padding:0.25rem 0.65rem; border-radius:20px; background:var(--bg-tertiary); color:var(--text-secondary); font-weight:500;">Curriculum Design</span>
+                            <span style="font-size:0.78rem; padding:0.25rem 0.65rem; border-radius:20px; background:var(--bg-tertiary); color:var(--text-secondary); font-weight:500;">Academic Research</span>
+                            <span style="font-size:0.78rem; padding:0.25rem 0.65rem; border-radius:20px; background:var(--bg-tertiary); color:var(--text-secondary); font-weight:500;">Module Development</span>
+                        </div>
+                    </div>
+
+                    <!-- Experience 6: INS (Professional/Volunteer) -->
+                    <div class="glass-card exp-card show" data-category="professional">
+                        <span class="badge exp-type-badge">Leadership & Management</span>
+                        <h3 class="exp-title">Coordinator & Founding Member</h3>
+                        <div class="exp-org">Initiative for Students (INS)</div>
+                        <div class="exp-date">
+                            <svg viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="M8 2v4"/><path d="M16 2v4"/></svg>
+                            Founding Member
+                        </div>
+                        <p class="exp-desc">
+                            Manages interest-free microfinance operations (Qard-e-Hasana) to provide ethical, accessible financial support to students in need. Coordinates community outreach activities to identify and engage beneficiaries, and maintains detailed beneficiary records and ledger databases to ensure transparency and accountability.
+                        </p>
+                        <div style="display:flex; flex-wrap:wrap; gap:0.4rem; margin-top:0.75rem;">
+                            <span style="font-size:0.78rem; padding:0.25rem 0.65rem; border-radius:20px; background:var(--color-accent); color:#fff; font-weight:600;">Microfinance (Qard-e-Hasana)</span>
+                            <span style="font-size:0.78rem; padding:0.25rem 0.65rem; border-radius:20px; background:var(--bg-tertiary); color:var(--text-secondary); font-weight:500;">Community Outreach</span>
+                            <span style="font-size:0.78rem; padding:0.25rem 0.65rem; border-radius:20px; background:var(--bg-tertiary); color:var(--text-secondary); font-weight:500;">Record Management</span>
+                            <span style="font-size:0.78rem; padding:0.25rem 0.65rem; border-radius:20px; background:var(--bg-tertiary); color:var(--text-secondary); font-weight:500;">Operations Coordination</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       VOLUNTEERING SECTION
+       ========================================================================== -->
+    <section class="section" id="volunteering" style="background-color: var(--bg-secondary);">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Volunteering & Community Engagement</h2>
+                <p class="section-subtitle">Deployments in emergency disaster management and public exhibitions</p>
+            </div>
+
+            <div class="volunteer-grid">
+                <!-- Volunteer 1: UKBET -->
+                <div class="glass-card volunteer-card">
+                    <div class="volunteer-icon-wrapper">
+                        <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <div class="volunteer-details">
+                        <h3 class="volunteer-role">Emergency Flood Response Volunteer</h3>
+                        <span class="volunteer-org">UKBET (United Kingdom Bangladesh Education Trust)</span>
+                        <div class="volunteer-meta">
+                            <span>Sylhet Division</span>
+                            <span>•</span>
+                            <span>2024 (Certified)</span>
+                        </div>
+                        <p style="font-size:0.95rem; color:var(--text-secondary); margin-top:0.5rem;">
+                            Assisted in executing certified field assessments and relief distribution logistics to flood-affected communities across Sylhet.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Volunteer 2: Manush Manusher Jonno -->
+                <div class="glass-card volunteer-card">
+                    <div class="volunteer-icon-wrapper">
+                        <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                    </div>
+                    <div class="volunteer-details">
+                        <h3 class="volunteer-role">Flood Relief Volunteer</h3>
+                        <span class="volunteer-org">Manush Manusher Jonno Foundation</span>
+                        <div class="volunteer-meta">
+                            <span>Moulvibazar</span>
+                            <span>•</span>
+                            <span>2024</span>
+                        </div>
+                        <p style="font-size:0.95rem; color:var(--text-secondary); margin-top:0.5rem;">
+                            Coordinated community support funds and directed supply chain logistics to deliver food, clean water, and medicine during acute river overflows.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Volunteer 3: Exhibition -->
+                <div class="glass-card volunteer-card">
+                    <div class="volunteer-icon-wrapper">
+                        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+                    </div>
+                    <div class="volunteer-details">
+                        <h3 class="volunteer-role">Exhibition Volunteer</h3>
+                        <span class="volunteer-org">Bangladesh-China Tea Exhibition 2025</span>
+                        <div class="volunteer-meta">
+                            <span>SUST, Sylhet</span>
+                            <span>•</span>
+                            <span>2025</span>
+                        </div>
+                        <p style="font-size:0.95rem; color:var(--text-secondary); margin-top:0.5rem;">
+                            Aided in guest relation services, event communication, and venue management during the international tea culture exposition held at SUST.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       SKILLS SECTION
+       ========================================================================== -->
+    <section class="section" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Professional Skills</h2>
+                <p class="section-subtitle">Methodological training, technical expertise, and linguistic tools</p>
+            </div>
+
+            <div class="skills-layout">
+                <!-- Research Skills -->
+                <div class="glass-card skills-card">
+                    <h3 class="skills-card-title">
+                        <svg viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                        Research & Field
+                    </h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Survey Design & Collection</span>
+                                <span class="skill-level">Advanced</span>
+                            </div>
+                            <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="90%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Kobo Toolbox</span>
+                                <span class="skill-level">Expert</span>
+                            </div>
+                            <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="95%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Qualitative/Quantitative Methods</span>
+                                <span class="skill-level">Intermediate</span>
+                            </div>
+                            <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="85%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Academic & Report Writing</span>
+                                <span class="skill-level">Advanced</span>
+                            </div>
+                            <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="88%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Literature Review</span>
+                                <span class="skill-level">Advanced</span>
+                            </div>
+                            <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="90%"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Technical Skills -->
+                <div class="glass-card skills-card">
+                    <h3 class="skills-card-title">
+                        <svg viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg>
+                        Technical Skills
+                    </h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">MS Word & Docs</span>
+                                <span class="skill-level">Expert</span>
+                            </div>
+                            <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="95%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">MS Excel & Sheets</span>
+                                <span class="skill-level">Advanced</span>
+                            </div>
+                            <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="85%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">MS PowerPoint</span>
+                                <span class="skill-level">Advanced</span>
+                            </div>
+                            <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="90%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Canva (Graphics)</span>
+                                <span class="skill-level">Intermediate</span>
+                            </div>
+                            <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="80%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">SPSS (Basic Statistical)</span>
+                                <span class="skill-level">Basic</span>
+                            </div>
+                            <div class="skill-bar-bg"><div class="skill-bar-fill" data-width="60%"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Languages & Soft Skills -->
+                <div class="glass-card skills-card">
+                    <h3 class="skills-card-title">
+                        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+                        Language Proficiency
+                    </h3>
+                    <div class="language-pills">
+                        <div class="lang-badge">
+                            <span class="lang-name">Sylheti</span>
+                            <span class="lang-level">Mother Tongue</span>
+                        </div>
+                        <div class="lang-badge">
+                            <span class="lang-name">Bangla</span>
+                            <span class="lang-level">Native</span>
+                        </div>
+                        <div class="lang-badge">
+                            <span class="lang-name">English</span>
+                            <span class="lang-level">Professional</span>
+                        </div>
+                        <div class="lang-badge">
+                            <span class="lang-name">Arabic</span>
+                            <span class="lang-level">Intermediate</span>
+                        </div>
+                        <div class="lang-badge">
+                            <span class="lang-name">Urdu</span>
+                            <span class="lang-level">Basic</span>
+                        </div>
+                    </div>
+                    
+                    <h3 class="skills-card-title" style="margin-top:1.5rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.5rem;">
+                        <svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+                        Soft Skills
+                    </h3>
+                    <div style="display:flex; flex-direction:column; gap:0.5rem; font-size:0.95rem; color:var(--text-secondary);">
+                        <div style="display:flex; gap:0.5rem; align-items:center;">
+                            <span style="color:var(--color-accent); font-weight:bold;">✔</span> Team Coordination & Field Management
+                        </div>
+                        <div style="display:flex; gap:0.5rem; align-items:center;">
+                            <span style="color:var(--color-accent); font-weight:bold;">✔</span> Community Communication & Rapport
+                        </div>
+                        <div style="display:flex; gap:0.5rem; align-items:center;">
+                            <span style="color:var(--color-accent); font-weight:bold;">✔</span> Public Speaking & Event Coordination
+                        </div>
+                        <div style="display:flex; gap:0.5rem; align-items:center;">
+                            <span style="color:var(--color-accent); font-weight:bold;">✔</span> Leadership & Empathy
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       CERTIFICATIONS & AFFILIATIONS SECTION
+       ========================================================================== -->
+    <section class="section" id="credentials" style="background-color: var(--bg-secondary);">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Certifications & Affiliations</h2>
+                <p class="section-subtitle">Specialized training programs, leadership associations, and university societies</p>
+            </div>
+
+            <div class="cert-grid">
+                <!-- Column 1: Certifications -->
+                <div>
+                    <h3 class="cert-column-title">
+                        <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="7"/><path d="M8.21 13.89 7 23l5-3 5 3-1.21-9.12"/></svg>
+                        Certifications & Professional Development
+                    </h3>
+                    <div class="cert-list">
+                        <!-- Cert 1 -->
+                        <div class="cert-card">
+                            <div class="cert-icon">
+                                <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                            </div>
+                            <div class="cert-details">
+                                <h4 class="cert-title">UN Millennium Fellow, Class of 2023</h4>
+                                <span class="cert-org">United Nations Academic Impact & MCN</span>
+                                <span class="cert-meta">Project: Children's Health Awareness (SDG 3)</span>
+                            </div>
+                        </div>
+
+                        <!-- Cert 2 -->
+                        <div class="cert-card">
+                            <div class="cert-icon">
+                                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9.09 9 3 6 3-6"/></svg>
+                            </div>
+                            <div class="cert-details">
+                                <h4 class="cert-title">Aspire Leaders Program 2025</h4>
+                                <span class="cert-org">Aspire Institute (Founded at Harvard University)</span>
+                                <span class="cert-meta">Leadership, professional development, and social action</span>
+                            </div>
+                        </div>
+
+                        <!-- Cert 3 -->
+                        <div class="cert-card">
+                            <div class="cert-icon">
+                                <svg viewBox="0 0 24 24"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"/></svg>
+                            </div>
+                            <div class="cert-details">
+                                <h4 class="cert-title">America 250: English Language Course</h4>
+                                <span class="cert-org">American Corner Sylhet & JAAGO Foundation</span>
+                                <span class="cert-meta">September – December 2025</span>
+                            </div>
+                        </div>
+
+                        <!-- Cert 4 -->
+                        <div class="cert-card">
+                            <div class="cert-icon">
+                                <svg viewBox="0 0 24 24"><path d="M23 7 16 12 23 17z"/><rect width="15" height="14" x="1" y="5" rx="2" ry="2"/></svg>
+                            </div>
+                            <div class="cert-details">
+                                <h4 class="cert-title">Assistant Video Editing Coordinator</h4>
+                                <span class="cert-org">Hult Prize OnCampus Program 2024–25, SUST</span>
+                                <span class="cert-meta">Media design and coordination support</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Column 2: Affiliations -->
+                <div>
+                    <h3 class="cert-column-title">
+                        <svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                        Student Leadership & Affiliations
+                    </h3>
+                    <div class="cert-list">
+                        <!-- Aff 1 -->
+                        <div class="cert-card">
+                            <div class="cert-icon">
+                                <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                            </div>
+                            <div class="cert-details">
+                                <h4 class="cert-title">Welfare Secretary</h4>
+                                <span class="cert-org">Social Work Association, SUST</span>
+                                <span class="cert-meta">Coordinating student welfare initiatives, support programs, and community services</span>
+                            </div>
+                        </div>
+
+                        <!-- Aff 2 -->
+                        <div class="cert-card">
+                            <div class="cert-icon">
+                                <svg viewBox="0 0 24 24"><path d="m18 8-6 6-6-6"/></svg>
+                            </div>
+                            <div class="cert-details">
+                                <h4 class="cert-title">Skill Development Secretary</h4>
+                                <span class="cert-org">Graduate Development Network (GDN SUST)</span>
+                                <span class="cert-meta">Organizing skill-enhancement seminars, masterclasses, and professional workshops</span>
+                            </div>
+                        </div>
+
+                        <!-- Aff 3 -->
+                        <div class="cert-card">
+                            <div class="cert-icon">
+                                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16.2 7.8-8.4 8.4"/><path d="m7.8 7.8 8.4 8.4"/></svg>
+                            </div>
+                            <div class="cert-details">
+                                <h4 class="cert-title">Senior Vice President</h4>
+                                <span class="cert-org">Moulvibazar Students Association of SUST (MOUSAS)</span>
+                                <span class="cert-meta">Leading student coordination, campus welcome events, and divisional welfare projects</span>
+                            </div>
+                        </div>
+
+                        <!-- Aff 4 -->
+                        <div class="cert-card">
+                            <div class="cert-icon">
+                                <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/></svg>
+                            </div>
+                            <div class="cert-details">
+                                <h4 class="cert-title">Former Vice President</h4>
+                                <span class="cert-org">Kulaura Students Association of Sylhet (KSAS)</span>
+                                <span class="cert-meta">Supervising local sub-district student representation and emergency relief support</span>
+                            </div>
+                        </div>
+
+                        <!-- Aff 5 -->
+                        <div class="cert-card">
+                            <div class="cert-icon">
+                                <svg viewBox="0 0 24 24"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                            </div>
+                            <div class="cert-details">
+                                <h4 class="cert-title">Finance Secretary</h4>
+                                <span class="cert-org">Public University Students Association of Kulaura (PUSAK)</span>
+                                <span class="cert-meta">Managing budgets, membership subscriptions, financial ledgers, and audit files</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       CONTACT SECTION
+       ========================================================================== -->
+    <section class="section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Let's discuss academic research opportunities or community development collaborations</p>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Info details column -->
+                <div class="contact-info-panel">
+                    <div class="contact-header-text">
+                        <h3>Contact Information</h3>
+                        <p>Feel free to reach out via email, phone, or LinkedIn. I am always open to discussing new research assistanceships, volunteer opportunities, and social work projects.</p>
+                    </div>
+
+                    <div class="contact-details-list">
+                        <!-- Email -->
+                        <div class="contact-detail-card">
+                            <div class="contact-detail-icon">
+                                <svg viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                            </div>
+                            <div class="contact-detail-text">
+                                <span class="contact-label">Email Address</span>
+                                <a href="mailto:2021233007@student.sust.edu" class="contact-value">2021233007@student.sust.edu</a>
+                                <a href="mailto:mohammad.scw.sust@gmail.com" class="contact-value" style="font-size:0.9rem; color:var(--text-secondary);">mohammad.scw.sust@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <!-- Phone -->
+                        <div class="contact-detail-card">
+                            <div class="contact-detail-icon">
+                                <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            </div>
+                            <div class="contact-detail-text">
+                                <span class="contact-label">Phone Numbers</span>
+                                <span class="contact-value">+8801791612845</span>
+                                <span class="contact-value" style="font-size:0.9rem; color:var(--text-secondary);">+8801576746059</span>
+                            </div>
+                        </div>
+
+                        <!-- LinkedIn -->
+                        <div class="contact-detail-card">
+                            <div class="contact-detail-icon">
+                                <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                            </div>
+                            <div class="contact-detail-text">
+                                <span class="contact-label">LinkedIn</span>
+                                <a href="https://linkedin.com/in/mohammadalisumon2845" target="_blank" class="contact-value">mohammadalisumon2845</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form column -->
+                <div class="glass-card">
+                    <form id="portfolio-contact" class="contact-form">
+                        <div class="form-group-row">
+                            <div class="form-group">
+                                <label for="name">Your Name *</label>
+                                <input type="text" id="name" class="form-control" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" class="form-control" placeholder="john@example.com" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" class="form-control" placeholder="Research Collaboration">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" class="form-control" placeholder="Write your message here..." required></textarea>
+                        </div>
+                        <div id="form-status" class="form-status"></div>
+                        <button type="submit" class="btn btn-primary" style="align-self: flex-start;">
+                            <svg style="width:16px;height:16px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       FOOTER
+       ========================================================================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-socials">
+                    <a href="https://linkedin.com/in/mohammadalisumon2845" target="_blank" class="social-link" title="LinkedIn" aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                    </a>
+                    <a href="mailto:2021233007@student.sust.edu" class="social-link" title="Email" aria-label="Email">
+                        <svg viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                    </a>
+                </div>
+                <p class="footer-text">
+                    &copy; 2026 Mohammad Ali Sumon. All Rights Reserved. | Shahjalal University of Science and Technology.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <button id="scroll-top" class="scroll-top-btn" title="Go to top" aria-label="Scroll to top">
+        <svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg>
+    </button>
+
+    <!-- JavaScript Actions -->
+    <script src="app.js"></script>
+</body>
+</html>
